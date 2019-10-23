@@ -686,4 +686,48 @@ border: "3px solid red",
 background: "purple"
 
 })
+
+### Common jQuery Methods
+**Getter:** we receive the value of the attribute/textContent/html etc.
+**Setter:** we change the value of all attributes
+
+* val(): get the current value of the first element in the set of matched elements or set the value of every matched element
+
+`$("input").val("mariona")`
+
+* text(): it returns the content of sth
+
+`$("h1").text("change h1text!")`
+
+* attr(): get the value of an attribute for the first element in the set of matched elements or set one or more attributes for every matched element
+
+`<img id="photo" src="brusch.jpg" alt="brush seller">`
+
+`$("img").attr("src")`
+`$("img").attr("src", "xxx,jpg")`
+`$("#photo).attr({`
+	`alt: "beijing seller",`
+	`title: "photo of beijing"`
+`});`
+
+from a list of several images, if i want to change the first:
+
+`$("img:first-of-type").css("", "")`
+
+last one:
+
+`$("img").last().css("", "")`
+
+all
+
+`$("img").css("", "")`
+
+* html(): it gives/change the inner htmnl, not only the text
+
+`$("ul").html("<li>jj</li><li>hjkj</li>")`
+
+
+* addClass()
+* removeClass()
+* toggleClass()
 <h2>Backend</h2>
