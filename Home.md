@@ -751,7 +751,9 @@ all
 Example with jQuery version of "this". We change only the clicked button, so we need "this".
 
 `$("button").click(function(){
+
 $(this).css("background", "pink")
+
 });`
 
 * **keypress()**:
