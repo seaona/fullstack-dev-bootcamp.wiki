@@ -692,7 +692,7 @@ background: "purple"
 
 **Setter:** we change the value of all attributes
 
-* **val()**: get the current value of the first element in the set of matched elements or set the value of every matched element
+* **val()**: get the current value of the first element in the set of matched elements or set the value of every matched element. It works for inputs, checkboxes, dropdown menus (<select> <option>) 
 
 `$("input").val("mariona")`
 
