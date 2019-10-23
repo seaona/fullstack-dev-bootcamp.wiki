@@ -771,7 +771,7 @@ if(event.which===13){
 console.log("you hit enter")}
 });`
 
-* **on()**: the most used event method. works similarly to addEventListener. It lets you specify the type of event to listen for (click, dblclick, dragstart, keypress, scroll, mouseenter, etc.)
+* **on()**: the most used event method. works similarly to addEventListener. It lets you specify the type of event to listen for (click, dblclick, dragstart, keypress, scroll, mouseenter, mouseleave, etc.)
 
 `$("#submit").on("click", function(){`
 `console.log("another click")`
