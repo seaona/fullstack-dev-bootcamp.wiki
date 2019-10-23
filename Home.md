@@ -728,7 +728,16 @@ all
 `$("ul").html("<li>jj</li><li>hjkj</li>")`
 
 
-* **addClass()**
-* **removeClass()**
-* **toggleClass()**
+* **addClass()**: add a specific class(es) to each element in the set of matched elements
+
+`$("p").addClass(oneClass twoClass);`
+
+* **removeClass()**: removes a specific class(es) to each element in the set of matched elements
+
+`$("p").removeClass(oneClass);`
+
+* **toggleClass()**: if it has the class, it removes it. If it doesn't have it, it adds it
+
+`$("p").toggleClass(oneClass);`
+
 <h2>Backend</h2>
