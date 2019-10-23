@@ -754,7 +754,22 @@ Example with jQuery version of "this". We change only the clicked button, so we 
 $(this).css("background", "pink")
 });`
 
-* **keypress()**:
+* **keypress()**: a method to add a keypress listener to element(s):
+
+`$("input[type="text"]).keypress(function(){`
+`alert("text input keypress");`
+`});`
+
+Note: keydown and keyup provide a code indicating which key is pressed, while keypress indicates which character was entered
+
+keycodes:
+i.e. enter key: 13
+https://keycode.info/
+
+`$("input").keypress(function(event){
+if(event.which===13){
+console.log("you hit enter")}
+});`
 
 * **on()**:
 
