@@ -740,4 +740,24 @@ all
 
 `$("p").toggleClass(oneClass);`
 
+
+### jQuery Events
+* **click()**: add a click listener to element(s). Ex. when we click to submit button, we pass a callback function
+
+`$("#submit").click(function(){`
+`console.log("another click");`
+`});`
+
+Example with jQuery version of "this". We change only the clicked button, so we need "this".
+
+`$("button").click(function(){`
+`$(this).css("background", "pink")`
+`});`
+
+* **keypress()**:
+
+* **on()**:
+
+
+
 <h2>Backend</h2>
