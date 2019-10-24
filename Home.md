@@ -778,7 +778,7 @@ console.log("you hit enter")}
 `});`
 
 #### jQuery Effects
-**.fadeOut()**
+**.fadeOut()** : it will transform an element from full opacity to full transparency.
 
 
 <h2>Backend</h2>
