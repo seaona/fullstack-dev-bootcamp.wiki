@@ -622,7 +622,7 @@ youmightnotneedjquery.com
 
 VANILLA JS: It's just writting Javascript WITHOUT jQuery
 
-ADDING JQUERY
+#### Adding jQuery
 download jQuery and link it locally
 compressed version (minimized version) or uncompressed
 
@@ -631,7 +631,7 @@ Content Distributed  Network
 
 
 
-JQUERY SELECTORS
+#### jQuery Selectors
 $("selectorGoesHere") it's the same as querySelectorAll, in that we provide a CSS style selector and jQuery will return all matching elements
 
 $  is a function
@@ -687,7 +687,7 @@ background: "purple"
 
 })
 
-### Common jQuery Methods
+#### Common jQuery Methods
 **Getter:** we receive the value of the attribute/textContent/html etc.
 
 **Setter:** we change the value of all attributes
@@ -741,7 +741,7 @@ all
 `$("p").toggleClass(oneClass);`
 
 
-### jQuery Events
+#### jQuery Events
 * **click()**: add a click listener to element(s). Ex. when we click to submit button, we pass a callback function
 
 `$("#submit").click(function(){`
@@ -777,7 +777,8 @@ console.log("you hit enter")}
 `console.log("another click")`
 `});`
 
-
+#### jQuery Effects
+**.fadeOut()**
 
 
 <h2>Backend</h2>
