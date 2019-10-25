@@ -740,6 +740,14 @@ all
 
 `$("p").toggleClass(oneClass);`
 
+* **.stopPropagation()**: if we click a ul, we are also clicking a li, body, html (bc of the box model), if we want to only select when click ul, and not call other events tight to li click, or others, just use event.stopPropagation.
+
+`$("span").on("click", function(event){
+ 	event.stopPropagation();
+	$(this).remove();
+})`
+
+
 
 #### jQuery Events
 * **click()**: add a click listener to element(s). Ex. when we click to submit button, we pass a callback function
