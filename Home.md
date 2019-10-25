@@ -780,5 +780,23 @@ console.log("you hit enter")}
 #### jQuery Effects
 **.fadeOut()** : it will transform an element from full opacity to full transparency.
 
+`$("div").fadeOut(1000) //it fades out in 1 s`
+
+The elements are still on the page, fadeOut doesn't remove them, only hides them.
+
+`$("button").on("click",function(){
+	$("div").fadeOut(1000);
+	console.log("fade out completed");
+});`
+
+**js doesn't wait** until fadeout has finished to go to next line (console log). 
+
+`$("button").on("click",function(){
+	$("div").fadeOut(1000, function(){
+		console.log("fade out completed");
+	});
+});`
+
+**.fadeOut(miliseconds, function(){what to do once finished fadeout})**
 
 <h2>Backend</h2>
