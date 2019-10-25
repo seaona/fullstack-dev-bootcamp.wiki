@@ -797,6 +797,17 @@ The elements are still on the page, fadeOut doesn't remove them, only hides them
 	});
 });`
 
-**.fadeOut(miliseconds, function(){what to do once finished fadeout})**
+`.fadeOut(miliseconds, function(){what to do once finished fadeout})`
+
+**.remove()**:  it removes the html object
+
+`$("div").remove();`
+
+ **.fadeIn()** : it will transform an element from transparency to opacity.
+`$("div").fadeIn(1000);`
+
+ **.fadeToggle()** : it knows if it will need to fade something in or out
+
+`$("div").fadeToggle(1000);`
 
 <h2>Backend</h2>
