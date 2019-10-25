@@ -747,6 +747,12 @@ all
 	$(this).remove();
 })`
 
+* **.parent()**: for referring to the parent element
+
+`$("span").on("click", function(event){
+	event.stopPropagation();
+	$(this).parent().remove();
+})`
 
 
 #### jQuery Events
