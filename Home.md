@@ -778,7 +778,7 @@ console.log("you hit enter")}
 `});`
 
 #### jQuery Effects
-**.fadeOut()** : it will transform an element from full opacity to full transparency.
+*  **.fadeOut()** : it will transform an element from full opacity to full transparency.
 
 `$("div").fadeOut(1000) //it fades out in 1 s`
 
@@ -789,7 +789,7 @@ The elements are still on the page, fadeOut doesn't remove them, only hides them
 	console.log("fade out completed");
 });`
 
-**js doesn't wait** until fadeout has finished to go to next line (console log). 
+js doesn't wait until fadeout has finished to go to next line (console log). 
 
 `$("button").on("click",function(){
 	$("div").fadeOut(1000, function(){
@@ -799,15 +799,28 @@ The elements are still on the page, fadeOut doesn't remove them, only hides them
 
 `.fadeOut(miliseconds, function(){what to do once finished fadeout})`
 
-**.remove()**:  it removes the html object
+*  **.remove()**:  it removes the html object
 
 `$("div").remove();`
 
- **.fadeIn()** : it will transform an element from transparency to opacity.
+*  **.fadeIn()** : it will transform an element from transparency to opacity.
 `$("div").fadeIn(1000);`
 
- **.fadeToggle()** : it knows if it will need to fade something in or out
+*  **.fadeToggle()** : it knows if it will need to fade something in or out
 
 `$("div").fadeToggle(1000);`
+
+
+*  **.slideDown()** : display the matched element with sliding down motion 
+
+`$("div").slideDown(1000, function(){
+		console.log("slide done");
+	});`
+
+*  **.slideUp()** : display the matched element with sliding up motion 
+
+*  **.slideToggle()** : display the matched element with sliding down, and hides the element with sliding up
+
+
 
 <h2>Backend</h2>
