@@ -755,6 +755,12 @@ all
 })`
 
 
+
+* **.append()**: to add content at the end of an element
+
+`$("ul").append("<li><span>X</span> "+inputBox+"</li>");
+$(this).val("");`
+
 #### jQuery Events
 * **click()**: add a click listener to element(s). Ex. when we click to submit button, we pass a callback function
 
