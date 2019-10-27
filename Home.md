@@ -12,6 +12,15 @@ The box model properties:
 
 <h3>CSS</h3>
 
+* Color Background gradients
+https://uigradients.com
+
+* Google Fonts:
+https://fonts.google.com/
+
+* Icons:
+https://fontawesome.com/
+
 <h3>Bootstrap</h3>
 
 <h3>Bootstrap 4</h3>
