@@ -854,3 +854,9 @@ js doesn't wait until fadeout has finished to go to next line (console log).
 
 
 <h2>Backend</h2>
+### Intro
+When we go to a website, several things happen:
+* Your query is submitted to your ISP
+* Within the ISP, the DNS takes the Domain name and turns it into an IP address
+* An HTTP Request is sent to the desire IP address
+* Your request finds the fastest path possible to the server with the specified IP
