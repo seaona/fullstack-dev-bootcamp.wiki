@@ -11,6 +11,7 @@ The box model properties:
 - margin: from box outside
 
 <h3>CSS</h3>
+The CSS document is often ordered by specificity of items (from more general, to more specific).
 
 * Color Background gradients
 https://uigradients.com
