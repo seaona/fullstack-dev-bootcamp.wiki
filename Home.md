@@ -878,10 +878,30 @@ To check what technology stack a web page is using, we can check it [here](https
 
 ### HTTP
 
-It's a protocol. We can use Postman to see how HTTP requests and responses work.
+It's a protocol. We can use Postman to see how HTTP requests and responses work. Every request has a verb.
+HTTP verbs:
 
-* GET
+* GET: to get the content of a page. We still can send some data though (i.e., if we do a search, we use a query string reddit.com/search?q=corgis&name=colt&city=sf).
+With a ? we separate the key value pairs (search, query).
+In Postman, we see the section Params, where we can add parameters key and value.
 * POST
 * PUT
 * PATCH
 * DELETE
+
+Response Parts:
+
+* Body: HTML, CSS, JS -> what we will see on the browser
+* Headers: the metadata about the response (i.e. Content Type, Date Time..)
+* Status Code: 200 OK, 404 ...
+
+### Backend Workflow
+
+**The application server file** (app.js). It listens to different requests, and it responses with different pieces. Structure:
+
+* **Setup**
+
+* **Database**
+
+* **Routes**
+
