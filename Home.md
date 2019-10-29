@@ -854,6 +854,7 @@ js doesn't wait until fadeout has finished to go to next line (console log).
 
 
 <h2>Backend</h2>
+
 ### Intro
 
 When we go to a website, several things happen:
@@ -874,3 +875,13 @@ When we go to a website, several things happen:
 * **Dynamic web pages** are compiled on the server side. We can have different JS, CSS or HTML sent every time. Ex. On reddit, everytime you go there is different content. Or, if you are logged in, is different as if not. The server is deciding what to sent back.
 
 To check what technology stack a web page is using, we can check it [here](https://stackshare.io).
+
+### HTTP
+
+It's a protocol. We can use Postman to see how HTTP requests and responses work.
+
+* GET
+* POST
+* PUT
+* PATCH
+* DELETE
