@@ -888,6 +888,7 @@ In Postman, we see the section Params, where we can add parameters key and value
 * PUT
 * PATCH
 * DELETE
+When we make a request, the page refreshes automatically.
 
 Response Parts:
 
