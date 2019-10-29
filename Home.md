@@ -855,7 +855,9 @@ js doesn't wait until fadeout has finished to go to next line (console log).
 
 <h2>Backend</h2>
 ### Intro
+
 When we go to a website, several things happen:
+
 * Your query is submitted to your ISP
 * Within the ISP, the DNS takes the Domain name and turns it into an IP address
 * An HTTP Request is sent to the desire IP address
@@ -864,8 +866,11 @@ When we go to a website, several things happen:
 * The server builds us the right content, often pulling the info from a database
 * The server responds with any combination of HTML, CSS and JS
 * Your browser renders the page
+
 ### Static vs Dynamic Locations
+
 * **Static web pages** use the same HTMl, CSS and JS every single time.
+
 * **Dynamic web pages** are compiled on the server side. We can have different JS, CSS or HTML sent every time. Ex. On reddit, everytime you go there is different content. Or, if you are logged in, is different as if not. The server is deciding what to sent back.
 
 To check what technology stack a web page is using, we can check it [here](https://stackshare.io).
