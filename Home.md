@@ -899,9 +899,13 @@ Response Parts:
 
 **The application server file** (app.js). It listens to different requests, and it responses with different pieces. Structure:
 
-* **Setup**
+* **Setup**: we include the right libraries, dependencies, etc.
 
-* **Database**
+* **Database**: setting up our database
 
-* **Routes**
+* **Routes**: 
 
+To start the server, we write in which port we are going to serve:
+
+`app.listen(3000, function(){
+console.log("serving on port 3000")});`
