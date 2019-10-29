@@ -945,16 +945,10 @@ Whenever this form is submitted it, we use the method post, and the action is wh
 By adding the "name" attribute, we tell the browser, when the user submits the form, breed and name should be equal to the inputs the user writes. 
 
 `app.post("/createDog", function(req, res){
-
    Dog.create({
-
        name: req.body.name,
-
       breed: req.body.breed
-
 }, function(err, dog){
-
     res.redirect("/dogs");
-});
-});
+});});
 `
