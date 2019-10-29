@@ -936,11 +936,11 @@ We need 3 things:
 Ex. Forms in HTML
 Whenever this form is submitted it, we use the method post, and the action is where are we making this post request:
 
-`<form action="/createDog" method="POST">
-  <input type="text" name="name" placeholder="name">name</input>
-  <input type="text" name="breed" placeholder="breed">breed</input>
-  <input type="submit">
-</form>;`
+`<form action="/createDog" method="POST">`
+  `<input type="text" name="name" placeholder="name">name</input>`
+  `<input type="text" name="breed" placeholder="breed">breed</input>`
+  `<input type="submit">`
+`</form>;`
 
 By adding the "name" attribute, we tell the browser, when the user submits the form, breed and name should be equal to the inputs the user writes. 
 
