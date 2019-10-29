@@ -909,3 +909,52 @@ To start the server, we write in which port we are going to serve:
 
 `app.listen(3000, function(){
 console.log("serving on port 3000")});`
+
+This code is listening to a get "/" . 
+When this happens, we render the page hom. 
+
+`app.get("/", function (req, res){
+   res.render("home")});
+`
+
+Here we listen to a get request "/dogs", and then, we get all the dogs from the database. Finally we render the dogs file
+
+`app.get("/dogs", function (req, res){
+
+   dog.find{}, function(err, dogs){
+
+   res.render("dogs", {dogs: dogs});
+
+});
+});`
+
+We need 3 things:
+1. Text Editor: where we write the code
+2. Terminal: where we run the server and have it listening
+3. Browser: to render and make requests
+
+Ex. Forms in HTML
+Whenever this form is submitted it, we use the method post, and the action is where are we making this post request:
+
+`<form action="/createDog" method="POST">
+  <input type="text" name="name" placeholder="name">name</input>
+  <input type="text" name="breed" placeholder="breed">breed</input>
+  <input type="submit">
+</form>;`
+
+By adding the "name" attribute, we tell the browser, when the user submits the form, breed and name should be equal to the inputs the user writes. 
+
+`app.post("/createDog", function(req, res){
+
+   Dog.create({
+
+       name: req.body.name,
+
+      breed: req.body.breed
+
+}, function(err, dog){
+
+    res.redirect("/dogs");
+});
+});
+`
