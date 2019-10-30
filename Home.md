@@ -953,3 +953,21 @@ By adding the "name" attribute, we tell the browser, when the user submits the f
     res.redirect("/dogs");
 });});
 `
+
+### The Command Line
+All commands have three parts: 
+
+* the utility 
+* the flags
+* the arguments 
+
+`ls -l ~/Desktop`
+
+The utility always comes first. The other two parts have different rules, depending on which command you are using: you may not have to use any flags or arguments at all
+
+Most important Commands
+
+* **ls**: (list) show all files and folders of the current location. You can do ls to a folder that you are not inside. I.e. "ls folderName"
+* **cd**: (change directories)  "cd nameOfFolder" , "cd .." (goes back 1 level)
+* 
+
