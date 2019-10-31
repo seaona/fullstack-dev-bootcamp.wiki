@@ -967,10 +967,10 @@ The utility always comes first. The other two parts have different rules, depend
 
 Most important Commands
 
-* **ls**: (list) show all files and folders of the current location. You can do ls to a folder that you are not inside. I.e. "ls folderName"
-* **cd**: (change directories)  "cd nameOfFolder" , "cd .." (goes back 1 level)
-* **touch**: (create a document) "touch documentName.txt"
-* **mkdir**: (create a new folder) "mkdir folderName"
-* **rm**: (delete a file) "rm documentName.txt"
-* **rm -rf**: (delete entire directories, means recursive force) "rm -rf documentName.txt"
+* **ls**: (list) show all files and folders of the current location. You can do ls to a folder that you are not inside. I.e. `"ls folderName"`
+* **cd**: (change directories)  `"cd nameOfFolder"` , `"cd .."` (goes back 1 level)
+* **touch**: (create a document) "touch documentName.txt" or `"touch /folder/documentName.txt"`
+* **mkdir**: (create a new folder) `"mkdir folderName"`
+* **rm**: (delete a file) `"rm documentName.txt"`
+* **rm -rf**: (delete entire directories, means recursive force) `"rm -rf documentName.txt"`
 
