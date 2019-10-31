@@ -971,4 +971,6 @@ Most important Commands
 * **cd**: (change directories)  "cd nameOfFolder" , "cd .." (goes back 1 level)
 * **touch**: (create a document) "touch documentName.txt"
 * **mkdir**: (create a new folder) "mkdir folderName"
+* **rm**: (delete a file) "rm documentName.txt"
+* **rm -rf**: (delete entire directories, means recursive force) "rm -rf documentName.txt"
 
