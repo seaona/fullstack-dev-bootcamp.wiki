@@ -969,5 +969,6 @@ Most important Commands
 
 * **ls**: (list) show all files and folders of the current location. You can do ls to a folder that you are not inside. I.e. "ls folderName"
 * **cd**: (change directories)  "cd nameOfFolder" , "cd .." (goes back 1 level)
-* 
+* **touch**: (create a document) "touch documentName.txt"
+* **mkdir**: (create a new folder) "mkdir folderName"
 
