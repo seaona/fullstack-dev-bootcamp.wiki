@@ -6,6 +6,7 @@
 * Javascript
 * DOM
 * jQuery
+
 **Backend**
 * Command Line
 * NodeJS
