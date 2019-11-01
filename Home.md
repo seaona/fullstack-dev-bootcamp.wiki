@@ -977,3 +977,20 @@ Most important Commands
 ### Node js
 Node is a **js runtime** built on Chrome's V8 js engine. Node uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.
 Node's package ecosystem, **npm**, is the largest ecosystem for open source libraries in the world.
+
+For opening the JS console:
+
+`node
+> 3+2//write js here
+>REPL //Read Evaluate Print Loop
+`
+For quitting: CTRL+c twice
+
+For openning Ruby console: **irb** (interactive Ruby console)
+
+In node, doesn't exist "document", "alert".. none of selectors, events exist here, because they exist on the browser side.
+
+#### Run a js file with Node
+
+`node <filename>`
+
