@@ -974,3 +974,6 @@ Most important Commands
 * **rm**: (delete a file) `"rm documentName.txt"`
 * **rm -rf**: (delete entire directories, means recursive force) `"rm -rf documentName.txt"`
 
+### Node js
+Node is a **js runtime** built on Chrome's V8 js engine. Node uses an event-driven, non-blocking I/O model that makes it lightweight and efficient.
+Node's package ecosystem, **npm**, is the largest ecosystem for open source libraries in the world.
