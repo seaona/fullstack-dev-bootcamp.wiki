@@ -1010,17 +1010,17 @@ NPm is the package manager for Javascript.
 We don't need to find a CDN etc.
 
 #### Including NPM Packages
-0. Create a json file in the current directory
+0. Create a json file in the current directory. If we don't have a json file, we cannot install packages locally in the folder
 
 `npm init`
 
-1. Installing a package
+1. Installing a package: it saves the package into a folder called node-modules
 
 `npm install packageName`
 
 2. Including a package in a JS file. 
 
-`npm require()`
+`npm require("packageName")`
 
 I.e. cat-me package
 
