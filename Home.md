@@ -539,6 +539,10 @@ console is an object and log is a method inside that object
 
 `console.log()`
 
+Another JS built in method:
+
+`var rounded= Math.round(4.3)`
+
 
 #### Adding Methods to Objects
 
