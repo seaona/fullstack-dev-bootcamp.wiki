@@ -998,3 +998,32 @@ In node, doesn't exist "document", "alert".. none of selectors, events exist her
 
 `node <filename>`
 
+
+### Node Package Manager (NPM)
+NPM is the largest ecosystem of open source libraries in the world.
+NPm is the package manager for Javascript.
+* On the frontend, we can add an HTML tag for adding a library (i.e. jQuery, Bootstrep, etc.).
+* On the backend, there is no HTML, so rather to call libraries we add packages. NPM has a command line tool, so we can install packages really easy.
+ 
+`npm install nameOfPackage`
+
+We don't need to find a CDN etc.
+
+#### Including NPM Packages
+0. Create a json file in the current directory
+
+`npm init`
+
+1. Installing a package
+
+`npm install packageName`
+
+2. Including a package in a JS file. 
+
+`npm require()`
+
+I.e. cat-me package
+
+`var cat= require("cat-me");`
+`catMe(); //function from the package`
+
