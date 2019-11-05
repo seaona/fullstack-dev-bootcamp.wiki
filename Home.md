@@ -1028,6 +1028,17 @@ I.e. cat-me package
 `catMe(); //function from the package`
 
 
-#### Frameworks: Express js
-Difference between a library and a framework
+#### Frameworks 
+Difference between a library and a framework. Both are external code that you are including in your application.
+
+* **Library**: When you call a library you are in control. A library is a collection of functionalities that you can call.
+
+* **Framework**: the framework calls you (inversion of control). Some decisions have been made for us. The point is take all the common stuff that we do in every application, so we focus on the specific content of the app.
+
+Heavy weight vs. Light weight 
+
+#### Express.js
+Express is a web development framework. It's the most popular framework for node.
+Rails is heavy weight (it does loads of things).
+Express is light weight, so we know exactly what we are doing. It's unopinionated (flexible).
 
