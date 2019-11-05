@@ -1042,3 +1042,21 @@ Express is a web development framework. It's the most popular framework for node
 Rails is heavy weight (it does loads of things).
 Express is light weight, so we know exactly what we are doing. It's unopinionated (flexible).
 
+`npm init
+npm install express`
+
+`var express = require("express");
+var app = express();`
+
+Tell express to listen for requests (Start Server):
+
+`app.listen(3000, function(){
+console.log("server has started");
+}) `
+
+**Routes**: are piece of code that will run some other code, depending on the request received on the server.
+Sintax: we use app. get/post/ etc. and 2 parameters as: **app.method("route", callbackfunction(){});**
+
+`app.get("/", function(){
+   res.send("hi there")
+});`
