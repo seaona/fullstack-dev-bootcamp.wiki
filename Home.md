@@ -1071,3 +1071,16 @@ Node_modules folder are usually no included in the projects (i.e. github). When 
 `npm install xx --save`
 
 We use **--save** to add in the package.json file, in the dependencies section.
+
+For automating server restar we use nodem. We install it globally in the computer
+
+`npm i -g nodemon`
+
+and then use it like:
+
+`nodemon`
+
+it will start the server and open in the "main: app.js" defined in the package.json file.
+
+
+
