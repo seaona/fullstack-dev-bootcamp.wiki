@@ -1057,7 +1057,8 @@ Tell express to listen for requests (Start Server):
 console.log("server has started");
 }) `
 
-**Routes**: are piece of code that will run some other code, depending on the request received on the server.
+**Routes**
+Routes are piece of code that will run some other code, depending on the request received on the server.
 Sintax: we use app. get/post/ etc. and 2 parameters as: **app.method("route", callbackfunction(){});**
 
 `app.get("/", function(){
@@ -1081,6 +1082,47 @@ and then use it like:
 `nodemon`
 
 it will start the server and open in the "main: app.js" defined in the package.json file.
+
+#### Routes: *
+
+If we want one route that catches them all (except the ones that we have defined) we use *.
+The order of routes matters. We always should put the route * at the end, after all the other routes have been defined. Otherwise, it will always show what * sends.
+The first route that matches is the only route that will be run.
+
+`app.get("*", function(req,res){`
+`res.send("the page doesn't exist");`
+`)}`
+
+Initial Page "/":
+
+`app.get("/", function(req,res){`
+`res.send("the page doesn't exist");`
+`)}`
+
+#### Route Parameters
+
+For not repeting ourselves on defining routes (we do not have to define 1 per each suburl), we can use patterns. We use ":" 
+
+`app.get("/r/:SubRedditName", function(req, res){
+res.send("welcome");)};`
+
+It will work, always in the urls localhost:3000/r/xxxx
+But it won't work if we add a "/", because it doesn't follow the pattern anymore: localhost:3000/r/cgdfg/sdlfk
+
+`app.get("/r/:SubRedditName/comments/:id/:dfs", function(req, res){
+res.send("welcome");)};`
+
+#### Accessing to Route Parameters
+To get the parameters of the url that a person is asking info to, we use the request info, specifically the params inside the req. In this case:
+
+`app.get("/r/:SubRedditName", function(req, res){
+res.send("welcome");)};`
+
+We will see:
+
+`console.log(req.params)`
+
+{SubRedditName: "url typed"}
 
 
 
