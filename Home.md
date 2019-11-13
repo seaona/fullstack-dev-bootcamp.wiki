@@ -1065,6 +1065,8 @@ Sintax: we use app. get/post/ etc. and 2 parameters as: **app.method("route", ca
    res.send("hi there")
 });`
 
+We can only do **res.send()** once per every app.get.!!
+
 #### Package.json
 Every npm package contain a package.json file. It contains all the metadata about this particular app/package (description, name author, license, mail, dependencies..).
 Node_modules folder are usually no included in the projects (i.e. github). When we are sharing code, and they depend on 10-20 packages, we can just put it in the package.json and express will install all the dependencies inside package.json.
