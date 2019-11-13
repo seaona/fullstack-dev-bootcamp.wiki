@@ -1115,6 +1115,7 @@ But it won't work if we add a "/", because it doesn't follow the pattern anymore
 res.send("welcome");)};`
 
 #### Accessing to Route Parameters
+
 To get the parameters of the url that a person is asking info to, we use the request info, specifically the params inside the req. In this case:
 
 `app.get("/r/:SubRedditName", function(req, res){
@@ -1125,6 +1126,9 @@ We will see:
 `console.log(req.params)`
 
 {SubRedditName: "url typed"}
+
+#### Rendering HTML files as response swith res.render()
+
 
 
 
