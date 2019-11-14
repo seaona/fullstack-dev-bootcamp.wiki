@@ -1148,11 +1148,11 @@ We install EJS:
 
 `app.get("/", function(req,res){
 res.render("dogs.ejs);
-});
+});´
 
 It enables us to add variables, loops, etc. (JS) to an HTML file. We add **<%= %>** inside an HTML tag and it will be treated as javascript.
 
-<h1>This next thing is javascript <%= 5+5 %> </h1>
+`<h1>This next thing is javascript <%= 5+5 %> </h1>`
 
 **Passing variables from app.js to dog.ejs file**
 
