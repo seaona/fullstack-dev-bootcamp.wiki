@@ -1157,3 +1157,5 @@ It enables us to add variables, loops, etc. (JS) to an HTML file. We add **<%= %
 **Passing variables from app.js to dog.ejs file**
 
 `res.render("fileName.ejs", {variableEJS: variableAppjs})`
+
+We use key value pairs.
