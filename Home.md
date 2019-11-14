@@ -1127,8 +1127,12 @@ We will see:
 
 {SubRedditName: "url typed"}
 
-#### Rendering HTML files as response swith res.render()
+#### Rendering HTML files as response with res.render()
+We can send HTML elements like:
 
+`app.get("/", function(req,res){
+res.send("<h1>Welcome</h1>")
+});`
 
 
 
