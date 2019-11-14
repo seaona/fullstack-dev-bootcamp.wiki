@@ -1134,5 +1134,26 @@ We can send HTML elements like:
 res.send("<h1>Welcome</h1>")
 });`
 
+We can use the method **res.render("dogs.html")** 
+ 
+#### EJS: Embedded Javascript
 
+We create a directory inside our project, called **Views**, and we add our .ejs files there, so whenever we call a render file, it will look at that directory.
 
+We install EJS:
+
+`npm install ejs`
+
+**res.render("dogs.ejs")** 
+
+`app.get("/", function(req,res){
+res.render("dogs.ejs);
+});
+
+It enables us to add variables, loops, etc. (JS) to an HTML file. We add **<%= %>** inside an HTML tag and it will be treated as javascript.
+
+<h1>This next thing is javascript <%= 5+5 %> </h1>
+
+**Passing variables from app.js to dog.ejs file**
+
+`res.render("fileName.ejs", {variableEJS: variableAppjs})`
