@@ -1159,3 +1159,18 @@ It enables us to add variables, loops, etc. (JS) to an HTML file. We add **<%= %
 `res.render("fileName.ejs", {variableEJS: variableAppjs})`
 
 We use key value pairs.
+
+#### EJS Tags
+
+*** <%= %>** the value inside, will be evaluated and returned in HTML itself
+
+*** <% %>** when we are doing logic, we don't want to display in HTML, so we don't use the equal sign.
+
+*** <%- %>**
+
+Example:
+
+`<% posts.forEach(function(post){ %>`
+`<li><%=post.title %> - <%=post.author %> </li>`
+`<%})%>`
+
