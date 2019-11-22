@@ -1183,9 +1183,9 @@ In the app.js document we need to tell the path, so on top we write:
 
 `app.use(express.static("public"));`
 
-And on the ejs document, we call the style sheet directly, we do not need to tell the path, since it's already done in app.js:
+And on the ejs document, we call the style sheet directly, we do not need to tell the path, since it's already done in app.js. We write / because we call the file not on the path we are now, but in the root directory:
 
-`<link rel="stylesheet" href="app.css">`
+`<link rel="stylesheet" href="/app.css">`
 
 We can also, avoid repeating calling ejs extensions like:
 
@@ -1196,18 +1196,18 @@ So we can writte on top of app.js:
 
 `app.set("view engine", "ejs");`
 
-### Partials
+### Partials/Layouts
 
 Partials are files, templates that we can write and include in other templates. i.e. the HTML boiler plate.
 We don't want to repeat it all the time.
-Inside **Views** folder, we create a new one called **Partials**. We can create inside:
+Inside **Views** folder, we create a new one called **Partials** also called Layouts. We can create inside:
 
 * header.js : inside here we put the initial HTML boiler plate (<html> <header>...<body>..) 
 * footer.js : inside here we put the final HTML boiler plate (</body></html>)
 
 Then we need to include the partials in the ejs files that we want, so we write:
 
-`<% include header %>`
+`<% include fileName %>`
 
 At the bottom:
 
