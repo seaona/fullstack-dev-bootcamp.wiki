@@ -1174,3 +1174,41 @@ Example:
 `<li><%=post.title %> - <%=post.author %> </li>`
 `<%})%>`
 
+### Working with Assets
+
+**Asset/Public folder** is somewhere we put our styling (static) resources.
+We put all the stylesheets and js that we need.
+
+In the app.js document we need to tell the path, so on top we write:
+
+`app.use(express.static("public"));`
+
+And on the ejs document, we call the style sheet directly, we do not need to tell the path, since it's already done in app.js:
+
+`<link rel="stylesheet" href="app.css">`
+
+We can also, avoid repeating calling ejs extensions like:
+
+`res.render("love.ejs");
+res.render("home.ejs");`
+
+So we can writte on top of app.js:
+
+`app.set("view engine", "ejs");`
+
+### Partials
+
+Partials are files, templates that we can write and include in other templates. i.e. the HTML boiler plate.
+We don't want to repeat it all the time.
+Inside **Views** folder, we create a new one called **Partials**. We can create inside:
+
+* header.js : inside here we put the initial HTML boiler plate (<html> <header>...<body>..) 
+* footer.js : inside here we put the final HTML boiler plate (</body></html>)
+
+Then we need to include the partials in the ejs files that we want, so we write:
+
+`<% include header %>`
+
+At the bottom:
+
+`<% include footer %>`
