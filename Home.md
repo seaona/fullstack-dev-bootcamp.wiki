@@ -1162,9 +1162,9 @@ We use key value pairs.
 
 #### EJS Tags
 
-*** <%= %>** the value inside, will be evaluated and returned in HTML itself
+*** <%= %>** the value inside, will be evaluated and rendered in HTML itself
 
-*** <% %>** when we are doing logic, we don't want to display in HTML, so we don't use the equal sign.
+*** <% %>** when we are doing logic, we don't want to display in HTML, it only evaluates, so we don't use the equal sign.
 
 *** <%- %>**
 
