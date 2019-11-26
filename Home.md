@@ -1269,3 +1269,12 @@ They use simpler data formats, as key-value pairs. There are 2 types in which AP
 
 * JSON: looks like javascript objects, but everything is a string. The difference is that we need "" around the keys, like {"person": "seaona"}. There is a chrome extension called "JSON View", for visualizing responses in a nicer way.
 * XML: extended markup language. It's syntactly similar to HTML, but it does not describe presentation as HTML does.
+
+**How to make HTTP Requests:**
+
+* Through Browser
+* Through Code: **curl** is a way to make requests from the command line to a webpage or an api. I.e.
+
+`curl https://google.com`
+
+* Make a request through Node:
