@@ -1278,6 +1278,19 @@ They use simpler data formats, as key-value pairs. There are 2 types in which AP
 `curl https://google.com`
 
 * Make a request through Node: we can make a request from a js file. We can use the **package [request](https://github.com/request/request)**.
+We will include the request package and then use it to make a request to a website. We will analize the response, if it's okay, we show all html body, if not, we console.log the error.
 
+`var request = require("request");`
+`request("http://google.com", function (error, response, body){`
+`if (error){`
+`console.log("something went wrong");`
+`console.log(error);`
+`}`
+`else {`
+`if (response ==200){`
+`console.log(body);`
+`}`
+`}`
+`});`
 
 
