@@ -1217,16 +1217,14 @@ At the bottom:
 ### POST Requests
 In the general app.js we add the following:
 
-`app.post("/addfriend", function(req, res){
-
-});`
+`app.post("/addfriend", function(req, res){});`
 
 In another route (friends.ejs) we add a form for triggering the Post request. When we add a form we have to add the name of the action, which is the post URL (/addfriend), and the method (POST):
 
-`<form action="/addfriend" method="POST">
-<input type="text" name="newfriend" placeholder="name">
-<button> I made a new friend </button>
-</form>`
+`<form action="/addfriend" method="POST">`
+`<input type="text" name="newfriend" placeholder="name">`
+`<button> I made a new friend </button>`
+`</form>`
 
 The name of the input is the key that we will look inside of the route. So the value of name, will be send in the body of the request if we put, inside app.post:
 
@@ -1246,8 +1244,6 @@ For updating the page where we are, we can use the method: redirect() in the res
 
 `res.redirect("/friends");`
 
-#### Intro to APIs
-
 #### Body-Parser
 
 Parse incoming request bodies in a middleware before your handlers, available under the req.body property.
@@ -1257,3 +1253,4 @@ Note As req.body's shape is based on user-controlled input, all properties and v
 
 Now, in the console.log we will see the input "newfriend" added by the user.
 
+#### Intro to APIs
