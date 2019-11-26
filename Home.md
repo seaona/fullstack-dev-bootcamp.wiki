@@ -1253,4 +1253,19 @@ Note As req.body's shape is based on user-controlled input, all properties and v
 
 Now, in the console.log we will see the input "newfriend" added by the user.
 
-#### Intro to APIs
+### Intro to APIs
+
+Application Programming Interface: they are interfaces for code/computers to talk to one another.
+**Web API's** generally communicate with HTTP.
+
+* https://ifttt.com : a way to have a visual interface to connect APIs.
+* https://www.programmableweb.com/ : api directory, you can browse by categories.
+
+#### JSON and XML
+
+We make HTTP requests to APIs and we get responses. When we use the internet, we make HTTP requests and get HTML back. API's don't response with HTML. HTML contains information about the structure of the page.
+APIs respond with data, not structure.
+They use simpler data formats, as key-value pairs. There are 2 types in which API response:
+
+* JSON: looks like javascript objects, but everything is a string. The difference is that we need "" around the keys, like {"person": "seaona"}. There is a chrome extension called "JSON View", for visualizing responses in a nicer way.
+* XML: extended markup language. It's syntactly similar to HTML, but it does not describe presentation as HTML does.
