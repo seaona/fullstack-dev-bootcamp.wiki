@@ -1293,4 +1293,16 @@ We will include the request package and then use it to make a request to a websi
 `}`
 `});`
 
+If we want to make a request to an API and access to a specific variable, we need to know that the body response, is a string:
+
+`console.log(typeof body) // string`
+
+So for accessing a variable of the string, we need to turn the string into an object. So we will parse with a js built in method **JSON.parse**:
+
+`var parsedData = JSON.parse(body)`
+`console.log(parsedData)`
+
+Now we get an object, so we can access to varibales.
+
+`console.log(parsedData["weather"]["id"])`
 
