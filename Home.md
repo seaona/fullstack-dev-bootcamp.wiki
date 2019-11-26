@@ -1308,4 +1308,9 @@ Now we get an object, so we can access to varibales.
 
 For getting dummy data, we can use [JSON Placeholder](https://jsonplaceholder.typicode.com/), a Fake Online REST API for Testing and Prototyping.
 
+#### Locus
+Locus is a debugging module which allows you to execute commands at runtime via a REPL.
+We can install it:** npm install -D locus** (-D: development dependencies)
+
+`eval(require("locus"));`
 
