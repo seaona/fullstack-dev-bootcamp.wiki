@@ -1212,3 +1212,48 @@ Then we need to include the partials in the ejs files that we want, so we write:
 At the bottom:
 
 `<% include footer %>`
+
+
+### POST Requests
+In the general app.js we add the following:
+
+`app.post("/addfriend", function(req, res){
+
+});`
+
+In another route (friends.ejs) we add a form for triggering the Post request. When we add a form we have to add the name of the action, which is the post URL (/addfriend), and the method (POST):
+
+`<form action="/addfriend" method="POST">
+<input type="text" name="newfriend" placeholder="name">
+<button> I made a new friend </button>
+</form>`
+
+The name of the input is the key that we will look inside of the route. So the value of name, will be send in the body of the request if we put, inside app.post:
+
+`console.log(req.body)`
+
+This is an object that contains all the data from the request body.
+Express doesn't create req.body for us, we need to create a js object, so we can use it. So we need to install a package: 
+
+**npm install body-parser**
+
+And then we add it into the project app.js like this, and tell Express to use it:
+
+`var bodyParser = require("body-parser");
+app.use(bodyParser.urlencoded({extended:true}));`
+
+For updating the page where we are, we can use the method: redirect() in the response of app.post:
+
+`res.redirect("/friends");`
+
+#### Intro to APIs
+
+#### Body-Parser
+
+Parse incoming request bodies in a middleware before your handlers, available under the req.body property.
+Note As req.body's shape is based on user-controlled input, all properties and values in this object are untrusted and should be validated before trusting. For example, 
+
+`console.log(req.body.newfriend);`
+
+Now, in the console.log we will see the input "newfriend" added by the user.
+
