@@ -1306,3 +1306,6 @@ Now we get an object, so we can access to varibales.
 
 `console.log(parsedData["weather"]["id"])`
 
+For getting dummy data, we can use [JSON Placeholder](https://jsonplaceholder.typicode.com/), a Fake Online REST API for Testing and Prototyping.
+
+
