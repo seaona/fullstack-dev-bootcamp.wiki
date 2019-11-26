@@ -1277,4 +1277,7 @@ They use simpler data formats, as key-value pairs. There are 2 types in which AP
 
 `curl https://google.com`
 
-* Make a request through Node:
+* Make a request through Node: we can make a request from a js file. We can use the **package [request](https://github.com/request/request)**.
+
+
+
