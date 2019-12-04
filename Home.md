@@ -1297,6 +1297,13 @@ In the request, we add a callback function:
 
 `function (error, response, body)`
 
+Inside this callback function we can add:
+
+`if(!=error&response.statusCode==200){`
+var parsedData= JSON.parse(body)
+console.log(parsedData["query"]["results"][""])
+}
+
 If we want to make a request to an API and access to a specific variable, we need to know that the body response, is a string:
 
 `console.log(typeof body) // string`
