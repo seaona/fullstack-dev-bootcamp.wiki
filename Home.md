@@ -1293,6 +1293,10 @@ We will include the request package and then use it to make a request to a websi
 `}`
 `});`
 
+In the request, we add a callback function:
+
+`function (error, response, body)`
+
 If we want to make a request to an API and access to a specific variable, we need to know that the body response, is a string:
 
 `console.log(typeof body) // string`
