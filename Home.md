@@ -1325,3 +1325,12 @@ We can install it:** npm install -D locus** (-D: development dependencies)
 
 `eval(require("locus"));`
 
+#### Pass a value from a form to a Request
+
+On one side, we create inside views, a page: "search.ejs", and add a form inside the page, adding the path of the results inside the action:
+
+`<form action="/results" method="GET">`
+`<input type="text" placeholder="add search item"`
+`<input type="submit">`
+`</form>`
+
