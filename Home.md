@@ -1327,10 +1327,10 @@ We can install it:** npm install -D locus** (-D: development dependencies)
 
 #### Pass a value from a form to a Request
 
-On one side, we create inside views, a page: "search.ejs", and add a form inside the page, adding the path of the results inside the action:
+On one side, we create inside views, a page: "search.ejs", and add a form inside the page, adding the route of the results inside the action. We also write a "name" so the data the user puts in the input it's going to be saved inside the "search":
 
 `<form action="/results" method="GET">`
-`<input type="text" placeholder="add search item"`
+`<input type="text" placeholder="add search item" name="search">`
 `<input type="submit">`
 `</form>`
 
