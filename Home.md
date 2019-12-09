@@ -1336,3 +1336,11 @@ On one side, we create inside views, a page: "search.ejs", and add a form inside
 `<input type="submit">`
 `</form>`
 
+
+#### Restful Apps
+
+There is a convention in rest, that we name the same in the get request and in the post request, like:
+
+`app.get("/campgrounds", function(req,res))`
+
+`app.post("/campgrounds", function(req, res))`
