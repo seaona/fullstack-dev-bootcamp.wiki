@@ -1174,6 +1174,8 @@ Example:
 `<li><%=post.title %> - <%=post.author %> </li>`
 `<%})%>`
 
+
+
 ### Working with Assets
 
 **Asset/Public folder** is somewhere we put our styling (static) resources.
@@ -1207,11 +1209,11 @@ Inside **Views** folder, we create a new one called **Partials** also called Lay
 
 Then we need to include the partials in the ejs files that we want, so we write:
 
-`<% include fileName %>`
+`<%- include ("partials/header") %>`
 
 At the bottom:
 
-`<% include footer %>`
+`<%- include ("partials/footer") %>`
 
 
 ### POST Requests
