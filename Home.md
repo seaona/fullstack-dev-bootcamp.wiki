@@ -1344,3 +1344,12 @@ There is a convention in rest, that we name the same in the get request and in t
 `app.get("/campgrounds", function(req,res))`
 
 `app.post("/campgrounds", function(req, res))`
+
+## Databases
+
+A db is a collection of information-data, and it has an interfaces (some sort of language and technology/tools).
+ 
+### SQL (relational) vs NoSQL (non-relational)
+
+SQL are tabular dbs and they are flat. We use joint-tables, where we express relations.
+In NoSQL we don't have to define patterns at a time (how a user table is). There are no tables and things can be nested (it looks like js). They are basically js objects and they have a bunch of key-value pairs. We don't have to deal with IDs, we can push data like an array.
