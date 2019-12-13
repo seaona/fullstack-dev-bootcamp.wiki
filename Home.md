@@ -1353,3 +1353,11 @@ A db is a collection of information-data, and it has an interfaces (some sort of
 
 SQL are tabular dbs and they are flat. We use joint-tables, where we express relations.
 In NoSQL we don't have to define patterns at a time (how a user table is). There are no tables and things can be nested (it looks like js). They are basically js objects and they have a bunch of key-value pairs. We don't have to deal with IDs, we can push data like an array.
+
+### Starting MongoDB
+After installing mongo, we need to define the path where the data is going to be stored. So in our project we create 2 folders: **data/db**
+We then specify this path to mongo, so we open a terminal and run **mongod --path /home/testing.../data/db**
+Then we start daemon: 
+**mongod**: starts the mongo demon on the background
+We open a new terminal and run the following code:
+**mongo start**: the mongo shell will open
