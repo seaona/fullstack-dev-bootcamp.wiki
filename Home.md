@@ -1358,11 +1358,13 @@ In NoSQL we don't have to define patterns at a time (how a user table is). There
 After installing mongo, we need to define the path where the data is going to be stored. So in our project we create 2 folders: **data/db**
 We then specify this path to mongo, so we open a terminal and run **mongod --path /home/testing.../data/db**
 Then we start daemon: 
-**mongod**: starts the mongo demon on the background
+* **mongod**: starts the mongo demon on the background
 We open a new terminal and run the following code:
-**mongo start**: the mongo shell will open.
+* **mongo start**: the mongo shell will open.
 
 ### Mongo DB Console
 
-**show dbs**: will show all the existing dbs
-**use name**: will start using the db "name", if it doesn't exist it will create it
+* **show dbs**: will show all the existing dbs
+* **use name**: will start using the db "name", if it doesn't exist it will create it
+* db.dogs.insert({name: "Rusty", breed: "Mutt"}): will create a **collection** called "dogs" and insert this data. 
+* db.dogs.find(): if we don't pass any argument, it will return all the dogs
