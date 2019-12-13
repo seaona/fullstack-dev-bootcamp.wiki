@@ -1360,4 +1360,9 @@ We then specify this path to mongo, so we open a terminal and run **mongod --pat
 Then we start daemon: 
 **mongod**: starts the mongo demon on the background
 We open a new terminal and run the following code:
-**mongo start**: the mongo shell will open
+**mongo start**: the mongo shell will open.
+
+### Mongo DB Console
+
+**show dbs**: will show all the existing dbs
+**use name**: will start using the db "name", if it doesn't exist it will create it
