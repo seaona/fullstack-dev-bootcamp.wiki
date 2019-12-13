@@ -1366,5 +1366,6 @@ We open a new terminal and run the following code:
 
 * **show dbs**: will show all the existing dbs
 * **use name**: will start using the db "name", if it doesn't exist it will create it
-* db.dogs.insert({name: "Rusty", breed: "Mutt"}): will create a **collection** called "dogs" and insert this data. 
-* db.dogs.find(): if we don't pass any argument, it will return all the dogs
+* **db.dogs.insert({name: "Rusty", breed: "Mutt"})**: will create a **collection** called "dogs" and insert this data. 
+* **db.dogs.find()**: if we don't pass any argument, it will return all the dogs
+* **db.dogs.find({name: "Rusty"})**: if we an argument, it will return the specific object
