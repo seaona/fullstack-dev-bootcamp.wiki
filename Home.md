@@ -1356,7 +1356,7 @@ In NoSQL we don't have to define patterns at a time (how a user table is). There
 
 ### Starting MongoDB
 After installing mongo, we need to define the path where the data is going to be stored. So in our project we create 2 folders: **data/db**
-We then specify this path to mongo, so we open a terminal and run **mongod --path /home/testing.../data/db**
+We then specify this path to mongo, so we open a terminal and run **mongod --dbpath /home/testing.../data/db**
 Then we start daemon: 
 * **mongod**: starts the mongo demon on the background
 We open a new terminal and run the following code:
