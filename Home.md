@@ -1369,3 +1369,16 @@ We open a new terminal and run the following code:
 * **db.dogs.insert({name: "Rusty", breed: "Mutt"})**: will create a **collection** called "dogs" and insert this data. 
 * **db.dogs.find()**: if we don't pass any argument, it will return all the dogs
 * **db.dogs.find({name: "Rusty"})**: if we an argument, it will return the specific object
+
+### CRUD
+
+* Create: 
+* **db.dogs.insert({name: "Rusty", breed: "Mutt"})**
+* Read:
+**db.dogs.find({name: "Rusty"})**
+* Update:
+**db.dogs.update({name: "Rusty"}, {breed: "newData"})**: first argument, we select it, second argument is what we update
+**db.dogs.update({name: "Rusty"}, {$set: {name: "newData", isCute: true}})**: we write **set** if we want to preserve the other data of the object Rusty (like breed)
+* Delete: remove
+* **db.dogs.remove({breed: "Labradoodle"})**
+* **db.dogs.remove({breed: "Labradoodle"}).limit(2)** : if we only want to remove 2
