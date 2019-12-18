@@ -1382,3 +1382,8 @@ We open a new terminal and run the following code:
 * Delete: remove
 * **db.dogs.remove({breed: "Labradoodle"})**
 * **db.dogs.remove({breed: "Labradoodle"}).limit(2)** : if we only want to remove 2
+
+
+### Mongoose
+
+It's a mongodb object for Nodejs. An NPM package that helps us interact with Mongo DB.
