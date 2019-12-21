@@ -1378,7 +1378,7 @@ We open a new terminal and run the following code:
 **db.dogs.find({name: "Rusty"})**
 * Update:
 **db.dogs.update({name: "Rusty"}, {breed: "newData"})**: first argument, we select it, second argument is what we update
-**db.dogs.update({name: "Rusty"}, {$set: {name: "newData", isCute: true}})**: we write **set** if we want to preserve the other data of the object Rusty (like breed)
+* **db.dogs.update({name: "Rusty"}, {$set: {name: "newData", isCute: true}})**: we write **set** if we want to preserve the other data of the object Rusty (like breed)
 * Delete: remove
 * **db.dogs.remove({breed: "Labradoodle"})**
 * **db.dogs.remove({breed: "Labradoodle"}).limit(2)** : if we only want to remove 2
@@ -1386,4 +1386,41 @@ We open a new terminal and run the following code:
 
 ### Mongoose
 
-It's a mongodb object for Nodejs. An NPM package that helps us interact with Mongo DB.
+It's a mongodb object for Nodejs. An NPM package that helps us interact with Mongo DB inside our javascript files.
+
+`var mongoose = require ("mongoose");`
+`mongoose.connect("mongodb://localhost/cat_app");`
+
+We need to connect to our database. We run mongod in the console and we want to connect to cat_app.
+If it doesn't find cat_app it will make the db for you.
+
+In our js we add:
+
+`var catSchema = new.mongoose.Schema({name: String, age: Number, temperament: String})`
+
+It is not defining a table but a pattern for our data. We do not forbid to add things.
+We need the structre, for calling the data and aticipate if data is missing.
+
+`var Cat = mongoose.model("Cat", catSchema);`
+
+Here we took the schema catSchema (the pattern that says every cat has a name, age...) and we compile it into a model, and we save it to a variable Cat. Now we can use this Cat variable to make new cats, update, find etc.
+"Cat" is always the singular version of the collecion name.
+So this is creating a collection called "Cats".
+
+`Cat.create`
+`Cat.find`
+
+It's not just a pattern but it has all the methods that we want. Now we will add a new cat:
+
+`var george= new Cat ({name: "george", age: 13});`
+
+For adding it to a db we need to save it:
+
+`george.save();`
+
+It can be that it doesn't save it. So we can write a callback function rather than save it blindly.
+
+`george.save(function(err, cat){if(err){console.log("sth went wrong")} else {console.log("we saved the cat to the db"}}});`
+
+
+We can check the db, by opening the mongo db console: "mongo", checking collections "show collections", and "db.cats.find()"
