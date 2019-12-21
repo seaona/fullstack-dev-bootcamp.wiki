@@ -1424,3 +1424,6 @@ It can be that it doesn't save it. So we can write a callback function rather th
 
 
 We can check the db, by opening the mongo db console: "mongo", checking collections "show collections", and "db.cats.find()"
+
+* The same creation can be done directly with the method Cat.create: 
+`Cat.create({name: "snow", age: 13}, function(err, cat){if (err){console.log(err)}else {console.log(cat)}}})`
