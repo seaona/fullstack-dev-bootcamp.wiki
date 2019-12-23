@@ -1427,3 +1427,8 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 
 * The same creation can be done directly with the method Cat.create: 
 `Cat.create({name: "snow", age: 13}, function(err, cat){if (err){console.log(err)}else {console.log(cat)}}})`
+
+
+*** Side note:** for updating a node package on the project:
+`npm uninstall mongoose `
+`npm install mongoose@5.3.15`
