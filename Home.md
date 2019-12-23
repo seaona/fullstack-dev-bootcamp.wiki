@@ -1432,3 +1432,11 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 *** Side note:** for updating a node package on the project:
 `npm uninstall mongoose `
 `npm install mongoose@5.3.15`
+
+### RESTful Routes
+
+*** name        url            verb     description**
+* **INDEX**     /dogs          GET      Display a list of all dogs
+* **NEW**       /dogs/new      GET      The route that shows the form to make a new dog
+* **CREATE**    /dogs         POST      Add new dog to DB
+* **SHOW**      /dogs/id:      GET      Shows info about one dog
