@@ -1440,3 +1440,7 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 * **NEW**       /dogs/new      GET      The route that shows the form to make a new dog
 * **CREATE**    /dogs         POST      Add new dog to DB
 * **SHOW**      /dogs/id:      GET      Shows info about one dog
+
+### More DB commands
+
+**db.collection.drop()**: for deleting all the data from a collection
