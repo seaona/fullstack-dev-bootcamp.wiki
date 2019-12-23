@@ -1389,7 +1389,7 @@ We open a new terminal and run the following code:
 It's a mongodb object for Nodejs. An NPM package that helps us interact with Mongo DB inside our javascript files.
 
 `var mongoose = require ("mongoose");`
-`mongoose.connect("mongodb://localhost:27017/cat_app");`
+`mongoose.connect("mongodb://localhost:27017/cat_app", {useNewUrlParser:true, useUnifiedTopology:true});`
 
 We need to connect to our database. We run mongod in the console and we want to connect to cat_app.
 If it doesn't find cat_app it will make the db for you.
