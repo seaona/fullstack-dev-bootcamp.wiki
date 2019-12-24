@@ -1442,9 +1442,12 @@ REST is a mapping between HTTP routes and CRUD. A pattern for defining our route
 * **NEW**       /dogs/new      GET      The route that shows the form to make a new dog
 * **CREATE**    /dogs         POST      Add new dog to DB
 * **SHOW**      /dogs/:id      GET      Shows info about one dog
-* **EDIT   **     /dogs/:id/edit   GET       Show edit page
-* **UPDATE  **      /dogs/:id  PUT           Update a particular dog, then redirect somewhere
+* **EDIT**     /dogs/:id/edit   GET       Show edit page
+* **UPDATE**      /dogs/:id  PUT           Update a particular dog, then redirect somewhere
 * **DESTROY**       /dog/:id  DELETE         Delete a particular dog
+
+https://codepen.io/urketadic/details/oZRdRN
+
 ### More DB commands
 
 **db.collection.drop()**: for deleting all the data from a collection
