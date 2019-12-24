@@ -1396,7 +1396,7 @@ If it doesn't find cat_app it will make the db for you.
 
 In our js we add:
 
-`var catSchema = new.mongoose.Schema({name: String, age: Number, temperament: String})`
+`var catSchema = new mongoose.Schema({name: String, age: Number, temperament: String})`
 
 It is not defining a table but a pattern for our data. We do not forbid to add things.
 We need the structre, for calling the data and aticipate if data is missing.
