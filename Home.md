@@ -1428,6 +1428,8 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 * The same creation can be done directly with the method Cat.create: 
 `Cat.create({name: "snow", age: 13}, function(err, cat){if (err){console.log(err)}else {console.log(cat)}}})`
 
+* On the Show page, let's show an element from the database. We will use the following method :
+**Blog.findById(req.params.id, function(err, foundBlog))** which takes 2 arguments, the element id and the callback function
 
 *** Side note:** for updating a node package on the project:
 `npm uninstall mongoose `
@@ -1451,3 +1453,4 @@ https://codepen.io/urketadic/details/oZRdRN
 ### More DB commands
 
 **db.collection.drop()**: for deleting all the data from a collection
+
