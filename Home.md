@@ -1431,6 +1431,8 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 * On the Show page, let's show an element from the database. We will use the following method :
 **Blog.findById(req.params.id, function(err, foundBlog))** which takes 2 arguments, the element id and the callback function
 
+* When adding a blog post from the user, if we want to run the HTMl from the user we change the `<%= %>` to` <%- %>` for evaluating the HTML entered by the user. However this is not safe, since user can add an html script tag.
+
 *** Side note:** for updating a node package on the project:
 `npm uninstall mongoose `
 `npm install mongoose@5.3.15`
