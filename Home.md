@@ -1463,3 +1463,4 @@ https://alejandrojs.wordpress.com/2017/06/30/limpiando-una-variable-usando-el-pa
 #### Methods
 * We use the **substring** method to limit the length of the string we are showing on a blog post.
 `blog.body.substring(0, 100)` we show from 0 to 100 chars.
+* For transforming a data format for a more readable one, we can use **`blog.created.toDateString()`**
