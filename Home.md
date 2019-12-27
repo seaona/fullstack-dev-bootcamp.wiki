@@ -1457,10 +1457,14 @@ https://codepen.io/urketadic/details/oZRdRN
 **db.collection.drop()**: for deleting all the data from a collection
 
 #### Express Packages
+
 * We use Express Sanitizer for getting rid of <script > tags from the user's inputs. 
 https://alejandrojs.wordpress.com/2017/06/30/limpiando-una-variable-usando-el-paquete-express-sanitizer/
+* For formating data in a more flexible way, we can use **moment js**
+https://momentjs.com/
 
 #### Methods
+
 * We use the **substring** method to limit the length of the string we are showing on a blog post.
 `blog.body.substring(0, 100)` we show from 0 to 100 chars.
 * For transforming a data format for a more readable one, we can use **`blog.created.toDateString()`**
