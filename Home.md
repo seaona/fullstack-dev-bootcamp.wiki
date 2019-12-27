@@ -1456,3 +1456,6 @@ https://codepen.io/urketadic/details/oZRdRN
 
 **db.collection.drop()**: for deleting all the data from a collection
 
+#### Express Packages
+* We use Express Sanitizer for getting rid of <script > tags from the user's inputs. 
+https://alejandrojs.wordpress.com/2017/06/30/limpiando-una-variable-usando-el-paquete-express-sanitizer/
