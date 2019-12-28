@@ -1468,3 +1468,5 @@ https://momentjs.com/
 * We use the **substring** method to limit the length of the string we are showing on a blog post.
 `blog.body.substring(0, 100)` we show from 0 to 100 chars.
 * For transforming a data format for a more readable one, we can use **`blog.created.toDateString()`**
+* HTML forms **don't support PUT requests**. They only support GET and POST. So we need to use a package called **Method-Override**. We install it with npm, require to use it and go to our Form and add **?_method=PUT** in the action and use a **POST** in the method:
+`<form class="ui form" action="/blogs/<%=blogs._id%>?_method=PUT" method="POST"`
