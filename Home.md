@@ -1444,14 +1444,14 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 
 REST is a mapping between HTTP routes and CRUD. A pattern for defining our routes.
 
-*** name        url            verb     description**
-* **INDEX**     /dogs          GET      Display a list of all dogs
-* **NEW**       /dogs/new      GET      The route that shows the form to make a new dog
-* **CREATE**    /dogs         POST      Add new dog to DB
-* **SHOW**      /dogs/:id      GET      Shows info about one dog
-* **EDIT**     /dogs/:id/edit   GET       Show edit page
-* **UPDATE**      /dogs/:id  PUT           Update a particular dog, then redirect somewhere
-* **DESTROY**       /dog/:id  DELETE         Delete a particular dog
+*** name        url            verb     description   mongooseMethod**
+* **INDEX**     /dogs          GET      Display a list of all dogs  `dog.find()`
+* **NEW**       /dogs/new      GET      The route that shows the form to make a new dog N/A
+* **CREATE**    /dogs         POST      Add new dog to DB  `dog.create()`
+* **SHOW**      /dogs/:id      GET      Shows info about one dog `dog.findById()`
+* **EDIT**     /dogs/:id/edit   GET       Show edit page  `dog.findById()`
+* **UPDATE**      /dogs/:id  PUT           Update a particular dog, then redirect somewhere `dog.findByIdAndUpdate()`
+* **DESTROY**       /dog/:id  DELETE         Delete a particular dog `dog.findByIdAndRemove()`
 
 https://codepen.io/urketadic/details/oZRdRN
 
@@ -1459,17 +1459,16 @@ https://codepen.io/urketadic/details/oZRdRN
 
 **db.collection.drop()**: for deleting all the data from a collection
 
-#### Express Packages
+#### Express Packages and Methods
 
-* We use Express Sanitizer for getting rid of <script > tags from the user's inputs. 
+* We use **express-sanitizer** for getting rid of <script > tags from the user's inputs. 
 https://alejandrojs.wordpress.com/2017/06/30/limpiando-una-variable-usando-el-paquete-express-sanitizer/
+We require the app to use it **app.use(expressSanitizer)** , the only requirement is that is written after body Parser. We will use it for CREATE and UPDATE, where user adds input data.
+`req.body.blog.body = req.sanitize (req.body.blog.body)`
 * For formating data in a more flexible way, we can use **moment js**
 https://momentjs.com/
-
-#### Methods
-
 * We use the **substring** method to limit the length of the string we are showing on a blog post.
 `blog.body.substring(0, 100)` we show from 0 to 100 chars.
 * For transforming a data format for a more readable one, we can use **`blog.created.toDateString()`**
-* HTML forms **don't support PUT requests**. They only support GET and POST. So we need to use a package called **Method-Override**. We install it with npm, require to use it and go to our Form and add **?_method=PUT** in the action and use a **POST** in the method:
+* HTML forms **don't support PUT requests**. They only support GET and POST. So we need to use a package called **Method-Override**. We install it with npm, require to use **app.use(methodOverride("_method"))**  it and go to our Form and add **?_method=PUT** in the action and use a **POST** in the method:
 `<form class="ui form" action="/blogs/<%=blogs._id%>?_method=PUT" method="POST"`
