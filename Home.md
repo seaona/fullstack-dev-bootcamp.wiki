@@ -1437,6 +1437,9 @@ We can check the db, by opening the mongo db console: "mongo", checking collecti
 `npm uninstall mongoose `
 `npm install mongoose@5.3.15`
 
+* **Blog.findByIdAndUpdate (id, newData, callback) **: for updating an element from the db
+* **Blog.findByIdAndDelete (id, callback) **: for deleting an element from the db
+
 ### RESTful Routes
 
 REST is a mapping between HTTP routes and CRUD. A pattern for defining our routes.
