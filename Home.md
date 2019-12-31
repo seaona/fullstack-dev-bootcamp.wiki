@@ -1472,3 +1472,18 @@ https://momentjs.com/
 * For transforming a data format for a more readable one, we can use **`blog.created.toDateString()`**
 * HTML forms **don't support PUT requests**. They only support GET and POST. So we need to use a package called **Method-Override**. We install it with npm, require to use **app.use(methodOverride("_method"))**  it and go to our Form and add **?_method=PUT** in the action and use a **POST** in the method:
 `<form class="ui form" action="/blogs/<%=blogs._id%>?_method=PUT" method="POST"`
+
+### Data Associations
+
+* **one-one**: one entity is related to another entity. I.e. campgrounds and comments
+* **one-many**: one user can have multiple photos
+* **many-many**: the association goes both ways. I.e. Students and courses.
+
+### Embedding Data
+
+I.e. One user with many blog posts publisheds. We can embed a list of the posts published inside the user schema like this:
+* `var userSchema= new mongoose.Schema({name: String, posts: [postSchema]})`
+We have to add the **postSchema** and not the post model. Also, it is important the order. If we embed data, the post schema needs to be defined before the userSchema.
+
+### Referencing Data
+
