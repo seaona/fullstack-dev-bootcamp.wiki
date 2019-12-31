@@ -1485,5 +1485,7 @@ I.e. One user with many blog posts publisheds. We can embed a list of the posts 
 * `var userSchema= new mongoose.Schema({name: String, posts: [postSchema]})`
 We have to add the **postSchema** and not the post model. Also, it is important the order. If we embed data, the post schema needs to be defined before the userSchema.
 
+* `user.findOne({name: "Colt"}, function(err, usr){if (err) {console.log(err)} else {user.posts.push ({title: "newpost"} user.save(function(err, usr){..}))} })`
+
 ### Referencing Data
 
