@@ -1489,3 +1489,18 @@ We have to add the **postSchema** and not the post model. Also, it is important 
 
 ### Referencing Data
 
+* We use the ids of the posts for referrencing data, rather than embedding the entire post.
+* var userSchema = new mongoose.Schema({email: String, .., **posts: [{type: mongoose.Schema.Types.ObjectId, ref: "Post" **}]})
+
+### Modul.Exports
+
+* It allows us to break things into files, for cleaning up our code and make things modular.
+* On the main file, we require the other files:
+* `var User = require("./models/user")` when we add "./" we are on the current directory
+* On the model file, 
+1. we first need to require mongoose **var mongoose = require("mongoose");** 
+2. add the model definition: **var userSchema = new mongoose.Schema({email: String, name: String ..})** and 
+3. Export the model like: **module.exports = mongoose.model("User", userSchema);**
+
+
+
