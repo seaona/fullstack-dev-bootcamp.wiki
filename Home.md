@@ -1502,5 +1502,11 @@ We have to add the **postSchema** and not the post model. Also, it is important 
 2. add the model definition: **var userSchema = new mongoose.Schema({email: String, name: String ..})** and 
 3. Export the model like: **module.exports = mongoose.model("User", userSchema);** so when we require it on the main file app.js, we get the model.
 
-
+### Seed.js File
+*** Error driven development**: we write some code that we want to work and we get an error. Then we iterate the code until the error goes away.
+* The **seed file** is going to clean the database and fulfill it with some dummy data. 
+* We create the file and **require mongoose and campground** model. 
+* We **clean the db**: `Campground.remove({}, function(err){if(err){..} else{console.log("campgrounds removed")}})`
+* We **module.exports = seedDB;** which is the function to clean the db
+* In the main app, we require seed.js and we call the function that we are exporting **seedDB()**;
 
