@@ -1500,7 +1500,7 @@ We have to add the **postSchema** and not the post model. Also, it is important 
 * On the model file, 
 1. we first need to require mongoose **var mongoose = require("mongoose");** 
 2. add the model definition: **var userSchema = new mongoose.Schema({email: String, name: String ..})** and 
-3. Export the model like: **module.exports = mongoose.model("User", userSchema);**
+3. Export the model like: **module.exports = mongoose.model("User", userSchema);** so when we require it on the main file app.js, we get the model.
 
 
 
