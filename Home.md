@@ -1510,3 +1510,4 @@ We have to add the **postSchema** and not the post model. Also, it is important 
 * We **module.exports = seedDB;** which is the function to clean the db
 * In the main app, we require seed.js and we call the function that we are exporting **seedDB()**;
 
+**Refactoring the code with Async + Await:** https://www.youtube.com/watch?v=D_q-sQCdZXw&t=383s
