@@ -1511,3 +1511,9 @@ We have to add the **postSchema** and not the post model. Also, it is important 
 * In the main app, we require seed.js and we call the function that we are exporting **seedDB()**;
 
 **Refactoring the code with Async + Await:** https://www.youtube.com/watch?v=D_q-sQCdZXw&t=383s
+
+### Nested Routes
+
+Example: a comment is dependent on a campground, so we need to include the campground's route firs:
+* NEW: cammpgrounds/:id/comments/new    --> GET
+* CREATE: campgrounds/:id/comments         --> POST
