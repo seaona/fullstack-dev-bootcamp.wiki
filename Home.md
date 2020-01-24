@@ -1523,3 +1523,19 @@ Example: a comment is dependent on a campground, so we need to include the campg
 * We create a new file in the folder: **public/stylesheets/main.css**
 * We add the file on the app.js script: **app.use(express.static(__dirname + "/public"));** . "_ _ dirname" is the directory where app.js lives in
 * Go on /partials/header.ejs file and on top, inside the head, add **<link rel="stylesheets" href="/stylesheets/main.css">**
+
+## Authentication
+
+### Stack 
+
+* **Passport.js**
+* **passport-local.js**: for username and password
+* **passport-local-mongoose.js**
+* **express-session**: to implement sessions
+
+### Sessions
+
+HTTP is supposed to be a stateless protocol. This means that when you send requests, they are supposed to be on time things. They don't contain info from previous requests. They are one time transactions.
+Sessions are a way to provide a state to HTTP. 
+When someone is logged in, there is a little bit of info saved (secret) in the request and sent to the server.
+As soon you are logged out, that piece of info is gone. 
