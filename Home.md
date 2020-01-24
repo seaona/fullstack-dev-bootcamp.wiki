@@ -1517,3 +1517,9 @@ We have to add the **postSchema** and not the post model. Also, it is important 
 Example: a comment is dependent on a campground, so we need to include the campground's route firs:
 * NEW: cammpgrounds/:id/comments/new    --> GET
 * CREATE: campgrounds/:id/comments         --> POST
+
+### Adding Custom CSS file
+
+* We create a new file in the folder: **public/stylesheets/main.css**
+* We add the file on the app.js script: **app.use(express.static(__dirname + "/public"));** . "_ _ dirname" is the directory where app.js lives in
+* Go on /partials/header.ejs file and on top, inside the head, add **<link rel="stylesheets" href="/stylesheets/main.css">**
