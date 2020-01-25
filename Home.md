@@ -1539,3 +1539,11 @@ HTTP is supposed to be a stateless protocol. This means that when you send reque
 Sessions are a way to provide a state to HTTP. 
 When someone is logged in, there is a little bit of info saved (secret) in the request and sent to the server.
 As soon you are logged out, that piece of info is gone. 
+
+### Using passport packages
+
+* On app.js we require all the packages above. 
+* Then we create a model called user.js, and also require mongoose and passport-local-mongoose
+* Then we create the userSchema: **var userSchema = new mongoose.Schema({user: String, password: String});**
+* Then we take the passport-local-mongoose package and add it into the userSchema --> this will add a bunch of methods in the userSchema: userSchema.plugin("passportLocalMongoose");
+* Then we compile the schema into a model: **var User = mongoose.model("User", userSchema)**
