@@ -1551,3 +1551,9 @@ As soon you are logged out, that piece of info is gone.
 * On app.js we add these 2 lines, responisble for reading the session, taking the data from the session that's encoded, and unencoding it (deserialize) and then encoding it (serialize) and put it back on the session:
 **1. passport.serializeUser(User.serializeUser());**
 **2. passport.deserializeUser(User.deserializeUser());**
+
+### Best Practice
+
+* We do not save the password on the DB, instead we save a hash. So we pass the password as a 2nd argument to User.register so it is hashed first
+* `User.register( new User({username: req.body.username}, req.body.password, function(err, user){...})`
+* In the db table we see **salt** (for un-hashing the password), **hash** and **username**
