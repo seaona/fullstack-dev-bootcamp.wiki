@@ -1552,8 +1552,15 @@ As soon you are logged out, that piece of info is gone.
 **1. passport.serializeUser(User.serializeUser());**
 **2. passport.deserializeUser(User.deserializeUser());**
 
-### Best Practice
+### Hash and Salt
 
 * We do not save the password on the DB, instead we save a hash. So we pass the password as a 2nd argument to User.register so it is hashed first
 * `User.register( new User({username: req.body.username}, req.body.password, function(err, user){...})`
 * In the db table we see **salt** (for un-hashing the password), **hash** and **username**
+
+### Adding a Middleware
+
+* We create a function which will run before the callback:
+* `function isLoggedin (req, res, next) {if(req.isAuthenticated){return next()} res.render("login")}`
+* We add the function as a **middleware**. If it's ok, will run next, which is the callback:
+* `app.get("/secret", isLoggedin, function(req,res){...})`
