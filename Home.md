@@ -1569,3 +1569,5 @@ As soon you are logged out, that piece of info is gone.
 
 * `npm install method-override`
 * `app.use(methodOverride(_method))` it's a convention, to use a query string value to override the method, specifying the query string key as a string argument to the methodOverride function.
+* On a form, we write **edit?_method=PUT** in a **POST method**:
+* `<form action="/campgrounds/<%= campground._id%>/edit?_method=PUT" method="POST">`
