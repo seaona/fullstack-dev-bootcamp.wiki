@@ -1564,3 +1564,8 @@ As soon you are logged out, that piece of info is gone.
 * `function isLoggedin (req, res, next) {if(req.isAuthenticated){return next()} res.render("login")}`
 * We add the function as a **middleware**. If it's ok, will run next, which is the callback:
 * `app.get("/secret", isLoggedin, function(req,res){...})`
+
+### Edit and Update Routes
+
+* `npm install method-override`
+* `app.use(methodOverride(_method))` it's a convention, to use a query string value to override the method, specifying the query string key as a string argument to the methodOverride function.
