@@ -1571,3 +1571,13 @@ As soon you are logged out, that piece of info is gone.
 * `app.use(methodOverride(_method))` it's a convention, to use a query string value to override the method, specifying the query string key as a string argument to the methodOverride function.
 * On a form, we write **edit?_method=PUT** in a **POST method**:
 * `<form action="/campgrounds/<%= campground._id%>/edit?_method=PUT" method="POST">`
+
+### Hack
+
+* We can nest 3 input values in a single object (i.e. "campground") by doing this on the form:
+* <input name="campground[name]">
+* <input name="campground[image]">
+* <input name="campground[description]">
+* Then we can access to the whole object in the route by calling **req.body.campground**:
+* `CampgroundFindByIdAndUpdate(req.params.id, req.body.campground, function(err, updatedCampground){..}`
+
