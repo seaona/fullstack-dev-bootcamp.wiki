@@ -1581,3 +1581,5 @@ As soon you are logged out, that piece of info is gone.
 * Then we can access to the whole object in the route by calling **req.body.campground**:
 * `CampgroundFindByIdAndUpdate(req.params.id, req.body.campground, function(err, updatedCampground){..}`
 
+* If we **require a file called index.js** inside a folder, there is no need to name it, since it will automatically look for index.js file:
+* `var middleware = require("../middleware")`  this will go to middleware folder and require the index.js file inside of it.
