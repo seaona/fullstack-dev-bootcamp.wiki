@@ -1584,3 +1584,36 @@ As soon you are logged out, that piece of info is gone.
 * If we **require a file called index.js** inside a folder, there is no need to name it, since it will automatically look for index.js file:
 * `var middleware = require("../middleware")`  this will go to middleware folder and require the index.js file inside of it.
 * **nodemon** looks for app.js file
+
+## Deploying with Heroku
+### Basic DeploymentSetup
+
+Before all, make sure we have the script `npm run` on your app. It tells Heroku what code to run to start the server. You need to add it to **package.json** , inside scripts `"start": "node app.js"`.
+What Heroku does everytime we push code is:
+1. run npm install
+2. run start script
+
+Then you can start with this steps:
+* `heroku login`
+* `git init` git must be initialized on the top level repository
+* `heroku create` it will make a new app on Heroku, generate a URL and associate it to the repository
+* `git remote` -v to see the remotes you have. Heroku added a remote to the repository, where we can push code to
+* `git add / git commit` what we want to send to Heroku remote
+* `git push heroku master` whatever code I have on the master branch is pushed to heroku
+* `heroku logs` to debug errors
+
+To run commands on heroku space, we use **heroku run + command**:
+
+* `heroku run ls` see what files are on the Heroku space we created
+
+### Database Deployment Setup with MongoDBAtlas
+
+* Sign in on: **mongodb.com/cloud/atlas**
+* Build my first cluster
+* Connect to Cluster and add a different IP: 0.0.0.0/0
+* Create a Mongodbuser 
+* Connect to the cluster: connection to your application (string)
+
+In the app we need to add:
+* `mongoose.connect("link from mongodbatlas", { useNewUrlParser: true, useCreateIndex: true}).then(() => {console.log("connected to db")} `
+* on username write your username, and on password, write password --> this should be saved in an envar 
