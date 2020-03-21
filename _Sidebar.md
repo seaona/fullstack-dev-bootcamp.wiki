@@ -7,6 +7,6 @@
 * DOM
 * jQuery
 
-**Backend**
+**[Backend](https://github.com/seaona/fullstack-dev-bootcamp/wiki#backend)**
 * Command Line
 * NodeJS
