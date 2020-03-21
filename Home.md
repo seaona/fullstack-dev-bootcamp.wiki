@@ -1618,3 +1618,7 @@ To run commands on heroku space, we use **heroku run + command**:
 In the app we need to add:
 * `mongoose.connect("link from mongodbatlas", { useNewUrlParser: true, useCreateIndex: true}).then(() => {console.log("connected to db")} `
 * on username write your username, and on password, write password --> this should be saved in an envar 
+
+### Environment Variables
+In Node, the way you access to the envars (variables that change depending on the environment) is using **process.ENV.nameOfVariable**. Example:
+* `process.ENV.port` or `process.ENV.IP` and use like `app.listen(process.ENV.port, process.ENV.IP)`
