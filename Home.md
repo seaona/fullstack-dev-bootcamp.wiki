@@ -1622,3 +1622,6 @@ In the app we need to add:
 ### Environment Variables
 In Node, the way you access to the envars (variables that change depending on the environment) is using **process.ENV.nameOfVariable**. Example:
 * `process.ENV.port` or `process.ENV.IP` and use like `app.listen(process.ENV.port, process.ENV.IP)`
+
+For creating ENVARs we always write them in capital letters. We write this on the command line:
+* `export DATABASEURL=mongodb://localhostXXX`
