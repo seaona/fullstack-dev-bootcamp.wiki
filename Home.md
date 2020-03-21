@@ -1605,6 +1605,7 @@ Then you can start with this steps:
 To run commands on heroku space, we use **heroku run + command**:
 
 * `heroku run ls` see what files are on the Heroku space we created
+* `heroku info` to see the url of the project, etc.
 
 ### Database Deployment Setup with MongoDBAtlas
 
