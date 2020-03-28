@@ -1638,3 +1638,5 @@ We can choose what we want the context of `this` to be, using this 3 methods. Th
 * **Call**: the first argument is whatever you want the value `this` to be. Commonly called **thisArg**. The rest of arguments are `thisArg, a, b, c..`. It invokes the function immediately. `person.dog.sayHello.call(person)`
 * **Apply**: almost identical to "Call", except "Apply" only takes 2 parameters, the first is thisArg, the second is **an array of parameters** that we want to send: thisArg, [a , b, c...]. It invokes the function immediately.
 * **Bind**: almost the same as "Call" but instead of invoking the function immediately, it returns a **function definition**. Used a lot with asyncronous code. We do not need to know all the arguments we want to pass upfront.
+
+Note: **setTimeOut** is a method from the window object. In asyncronous code, it will run a function after the time you defined. `setTimeOut(function() {...}, 2000)`
