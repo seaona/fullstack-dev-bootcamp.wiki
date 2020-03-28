@@ -1640,3 +1640,6 @@ We can choose what we want the context of `this` to be, using this 3 methods. Th
 * **Bind**: almost the same as "Call" but instead of invoking the function immediately, it returns a **function definition**. Used a lot with asyncronous code. We do not need to know all the arguments we want to pass upfront.
 
 Note: **setTimeOut** is a method from the window object. In asyncronous code, it will run a function after the time you defined. `setTimeOut(function() {...}, 2000)`
+
+### New Keyword
+We can set the context of the keyword `this` using the `new` keyword. It refers to the object created when we use new.
