@@ -1643,3 +1643,14 @@ Note: **setTimeOut** is a method from the window object. In asyncronous code, it
 
 ### New Keyword
 We can set the context of the keyword `this` using the `new` keyword. It refers to the object created when we use new.
+## OOP
+### Constructor Functions
+* The function name is capitalized: `function House(bedrooms, bathrooms){this.bedrooms= bedrooms; this.bathrooms=bathrooms};`
+* We are attaching properties to the keyword `this` to refer to the object we will create from our constructor function
+### The New Keyword
+* The constructor will only work if we add `new`, when creating a new object: `var firstHouse = new House(2,3)`
+* First, it creates an empty object
+* Second, it sets the value of the keyword `this` in the constructor function
+* Third, it adds an implicit `return this` at the end of the function
+### Multiple Constructors
+* When we have 2 constructors very similar (i.e. for creating a Car and a Motorbike) we can refactor the code, using call/apply to change the value of `this`.
